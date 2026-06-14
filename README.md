@@ -1,1 +1,1 @@
- Hi, I'm Devang, an 19-year-old researcher. Focused on research for neural networks , bci , space exploration and more .Open to collaborations and research discussions. all of my repos are either private or deleted for now will update soon!
+ill be great one day
